@@ -1,0 +1,16 @@
+Senior AI / UASE 0.1.0 — public source preparation
+
+Original source inventory: 71 tracked files, all project paths preserved.
+Sanitized snapshot compared against original source: only the normalized workspace example differed after CRLF/LF normalization.
+Restored package: Python 3.12, editable install successful, version/help/analyze/static evaluator/compatibility matrix smoke tests passed.
+Portable console entry-point test fix: resolve scripts directory from sysconfig.
+Restored local test baseline: 76 passed.
+Restored hosted CI baseline: 4/4 Windows and Ubuntu × Python 3.12 and 3.13 passed.
+
+The current public commit has its own CI run. The development preview does not establish live external API compatibility or Antigravity UI visibility. Static inspection is not runtime security verification.
+
+Public source snapshot verification:
+- Linux Python 3.12: 76 tests passed in 6.67 seconds; compileall passed.
+- Included example: analyze, static evaluation (quality_reviewed), compatibility matrix and native dry-run installation preview all exited successfully.
+- Wheel built successfully (uase-0.1.0-py3-none-any.whl) and installed non-editably in a virtual environment; uase version and import verified outside source root.
+- Publication audit found no private Drive links, private repository references, personal email addresses, personal absolute Windows paths, actual credentials, backup bundles or databases in tracked files. Three intentionally synthetic credential fixtures were manually confirmed as tests.

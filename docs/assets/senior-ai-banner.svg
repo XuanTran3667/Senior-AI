@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+ <title id="title">Senior AI — Universal AI Skills Ecosystem</title><desc id="desc">Discover, evaluate and manage AI skills with a safety-first workflow.</desc>
+ <defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102034"/><stop offset="1" stop-color="#113c45"/></linearGradient>
+  <linearGradient id="accent" x2="1" y2="1"><stop stop-color="#58e0bc"/><stop offset="1" stop-color="#6a9aff"/></linearGradient>
+  <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#8fc1c3" stroke-opacity=".09"/></pattern>
+ </defs>
+ <rect width="1200" height="310" rx="24" fill="url(#bg)"/><rect width="1200" height="310" rx="24" fill="url(#grid)"/>
+ <g transform="translate(925 151)" stroke="url(#accent)" stroke-width="2.5">
+ <path d="M0-97L85-48 85 48 0 97-85 48-85-48Z" fill="none" opacity=".55"/>
+ <path d="M0-68L59-34 59 34 0 68-59 34-59-34Z" fill="#203c4c"/>
+ <path d="M-85-48L0 0 85-48M-85 48L0 0 85 48M0-97V97" opacity=".58" fill="none"/>
+ <circle r="23" fill="#102e3d"/><path d="M-10 0L-2 8 12-9" fill="none" stroke="#69e7c3" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+ <g fill="#69e7c3" stroke="none"><circle cy="-97" r="6"/><circle cy="97" r="6"/><circle cx="-85" cy="-48" r="6"/><circle cx="85" cy="-48" r="6"/><circle cx="-85" cy="48" r="6"/><circle cx="85" cy="48" r="6"/></g>
+ </g>
+ <rect x="66" y="42" width="143" height="30" rx="15" fill="#2b5b5e"/><text x="137" y="62" text-anchor="middle" fill="#bafce7" font-family="system-ui,sans-serif" font-weight="650" font-size="13" letter-spacing="1.1">UASE • v0.1.0</text>
+ <text x="64" y="144" font-family="system-ui,sans-serif" font-size="76" font-weight="750" fill="#f3f8fa" letter-spacing="-2.5">Senior AI</text>
+ <text x="67" y="182" font-family="system-ui,sans-serif" font-size="25" font-weight="500" fill="#8fe3cf">Universal AI Skills Ecosystem</text>
+ <text x="67" y="235" font-family="system-ui,sans-serif" font-size="18" fill="#c2d4df">Discover  •  Evaluate  •  Install  •  Maintain</text>
+ <path d="M68 262H705" stroke="#537581" stroke-width="1"/><text x="68" y="283" font-family="system-ui,sans-serif" font-size="13" fill="#8bb4bf" letter-spacing="1">LOCAL-FIRST TOOLKIT     /     SAFETY-FIRST WORKFLOW</text>
+</svg>
