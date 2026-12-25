@@ -1,0 +1,26 @@
+name: AgentShield
+
+on:
+  pull_request:
+    branches: [master, main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    name: Scan agent configuration (report only)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      # Pinned to the v1.6.0 commit. Report only: findings do not fail the build.
+      - uses: affaan-m/agentshield@b0891303bdcd6037376a94263d45cfd2ff3dfb98
+        with:
+          path: "."
+          min-severity: "medium"
+          fail-on-findings: "false"

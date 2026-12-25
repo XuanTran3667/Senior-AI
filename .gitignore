@@ -39,3 +39,4 @@ tmp/
 *.bundle.zip
 .DS_Store
 Thumbs.db
+.venv-swarm/

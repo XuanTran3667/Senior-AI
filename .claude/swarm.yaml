@@ -1,0 +1,19 @@
+swarm:
+  name: senior-ai-review
+  max_concurrent: 2
+  budget_usd: 1.0
+  model: opus
+
+agents:
+  reviewer:
+    description: Read-only code review
+    model: haiku
+    tools: [Read, Grep, Glob]
+    prompt: |
+      Review the Python code for correctness and missing tests. Follow AGENTS.md. Do not edit files.
+  security-reviewer:
+    description: Read-only security review
+    model: haiku
+    tools: [Read, Grep, Glob]
+    prompt: |
+      Look for path traversal, command injection, unsafe deserialization and leaked secrets. Do not edit files.
